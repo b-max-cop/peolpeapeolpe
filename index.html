@@ -1,106 +1,155 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>개인 이력서</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <!-- 화면 확대를 막지 않는다 (user-scalable, maximum-scale 쓰지 않음) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>상명대학교 소프트웨어학과</title>
+  <meta name="description" content="상명대학교 소프트웨어학과(천안) 홈페이지: 학과 소개, 교육과정, 교수진, 학사일정, 학과 공지">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-  <div class="container header-content">
-    <div>
-      <h1>B-max</h1>
-      <p>상명대학교 소프트웨어학과 1학년</p>
-      <p>프로그래밍과 3D 그래픽에 관심있는 평범한 대학생입니다.</p>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- 헤더: 모든 쪽 공통 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="상명대학교 소프트웨어학과 메인으로">
+        <!-- 로고: 학교 로고 이미지를 쓰지 않고 글자로 직접 만든 표시 -->
+        <span class="brand-mark" aria-hidden="true">SMU</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-name">소프트웨어학과</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="sr-only">메뉴 열기</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="about.html">학과안내</a></li>
+          <li><a href="curriculum.html">교육과정</a></li>
+          <li><a href="faculty.html">교수소개</a></li>
+          <li><a href="academic.html">학사안내</a></li>
+          <li><a href="notice.html">커뮤니티</a></li>
+        </ul>
+      </nav>
     </div>
-    <a class="github-link" href="https://github.com/b-max-cop" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-  </div>
-</header>
+  </header>
 
-<main class="container">
-<section id="achievements">
-<h2>실적</h2>
-<table>
-<thead><tr><th>시기</th><th>분류</th><th>내용</th><th>역할</th></tr></thead>
-<tbody>
-<tr><td>2026.07</td><td>프로젝트</td><td>친구들과 모여 게임 제작 프로젝트를 결성. 이후 지속적으로 진행중이다.</td><td>기획, 프로그래밍</td></tr>
-<tr><td>2024.07</td><td>활동</td><td>학교에서 일주일간 진행한 프로젝트에서 '싼데비슷한'이란 이름으로 모둠원들과 퍼즐 게임을 제작하였다.</td><td>기획, 디자인, 프로그래밍</td></tr>
-<tr><td>2024.03 - 2024.12</td><td>활동</td><td>도서부 회장 선거에서 부회장을 맡게되어 한 해 일정을 작성하고 각종 도서부 홍보 포스터를 제작하였다.</td><td>도서부 부회장</td></tr>
-<tr><td>2023.03 - 2023.05</td><td>활동</td><td>친구들을 모아 독서 모임을 만들어 책을 읽고 토론하는 활동을 했다.</td><td>부원</td></tr>
-</tbody>
-</table>
-</section>
+  <main id="main">
+    <!-- 첫 화면: 한눈에 소프트웨어학과 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-campus">천안캠퍼스</p>
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-school">상명대학교</span>
+          <span class="hero-dept">소프트웨어학과</span>
+        </h1>
+        <p class="hero-desc">이론과 실습을 함께 하며 창의적으로 소프트웨어를 설계하고 개발하는 사람을 키우는 학과</p>
+        <a class="hero-link" href="about.html">학과 소개 보기 <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- 장식: 코드 줄 모양 (읽는 프로그램은 건너뜀) -->
+      <div class="hero-code" aria-hidden="true">
+        <span>class Student {</span>
+        <span>&nbsp;&nbsp;learn(theory, practice);</span>
+        <span>&nbsp;&nbsp;design();</span>
+        <span>&nbsp;&nbsp;build();</span>
+        <span>}</span>
+      </div>
+    </section>
 
-<section id="courses">
-<h2>수강 과목</h2>
-<ul class="course-list">
-<li><span>사고와 표현</span><b>교양</b></li>
-<li><span>유비쿼터스컴퓨팅과 미래사회</span><b>교양</b></li>
-<li><span>이산수학</span><b>전공</b></li>
-<li><span>컴퓨터프로그래밍II</span><b>전공</b></li>
-<li><span>기초수학</span><b>교양</b></li>
-<li><a href="#weekly-practice">웹프로그래밍 및 AI에이전트 활용</a><b>전공</b></li>
-<li><span>컴퓨터프로그래밍 실습II</span><b>전공</b></li>
-</ul>
-</section>
+    <!-- 바로가기 카드 4개 -->
+    <section class="section quick" aria-labelledby="quick-title">
+      <div class="container">
+        <h2 class="section-title" id="quick-title">바로가기</h2>
+        <ul class="quick-list">
+          <li>
+            <a class="quick-card" href="about.html">
+              <span class="quick-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>
+              </span>
+              <span class="quick-name">학과소개</span>
+              <span class="quick-text">인사말 · 교육목표 · 졸업 후 진로</span>
+            </a>
+          </li>
+          <li>
+            <a class="quick-card" href="curriculum.html">
+              <span class="quick-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4V4Z"/><path d="M8 9h8M8 13h8"/></svg>
+              </span>
+              <span class="quick-name">교과과정</span>
+              <span class="quick-text">1~4학년 과목과 학점</span>
+            </a>
+          </li>
+          <li>
+            <a class="quick-card" href="faculty.html">
+              <span class="quick-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.2 4.4 1.9 5 5.4"/></svg>
+              </span>
+              <span class="quick-name">구성원소개</span>
+              <span class="quick-text">교수진과 연구실</span>
+            </a>
+          </li>
+          <li>
+            <a class="quick-card" href="academic.html#calendar">
+              <span class="quick-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+              </span>
+              <span class="quick-name">학사일정</span>
+              <span class="quick-text">한 달 일정 한눈에 보기</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-<section id="timetable">
-<h2>시간표</h2>
-<div class="semester-buttons">
-<button class="semester-button active" data-semester="first">1-1학기</button>
-<button class="semester-button" data-semester="second">1-2학기</button>
-</div>
+    <!-- 학과공지 최신 4개 (js/main.js가 채움) -->
+    <section class="section notices" aria-labelledby="notice-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="notice-title">학과공지</h2>
+          <a class="more-link" href="notice.html">전체 공지 보기 <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="notice-list" id="notice-list"></ul>
+        <noscript><p>공지 목록을 보려면 자바스크립트를 켜 주세요. <a href="notice.html">커뮤니티</a>에서도 볼 수 있습니다.</p></noscript>
+      </div>
+    </section>
+  </main>
 
-<div id="schedule-first" class="schedule-panel active">
-<h3>1-1학기</h3>
-<table class="schedule-table">
-<thead><tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr></thead>
-<tbody>
-<tr><th>09</th><td></td><td class="yellow">소프트웨어<br>개론(SW)<small>I107</small></td><td></td><td class="lime">디지털인문학<small>I105</small></td><td class="blue">컴퓨터프로그래밍Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>10</th><td></td><td class="yellow">소프트웨어<br>개론(SW)<small>I107</small></td><td></td><td class="lime">디지털인문학<small>I105</small></td><td class="blue">컴퓨터프로그래밍Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>11</th><td></td><td class="yellow">소프트웨어<br>개론(SW)<small>I107</small></td><td></td><td class="lime">디지털인문학<small>I105</small></td><td class="blue">컴퓨터프로그래밍Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>12</th><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><th>1</th><td></td><td></td><td></td><td class="green">컴퓨터구조<small>I211</small></td><td class="orange">컴퓨터프로그래밍실습Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>2</th><td class="red">확률통계(Flip)<small>N204</small></td><td></td><td></td><td class="green">컴퓨터구조<small>I211</small></td><td class="orange">컴퓨터프로그래밍실습Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>3</th><td class="red">확률통계(Flip)<small>N204</small></td><td></td><td></td><td class="green">컴퓨터구조<small>I211</small></td><td class="orange">컴퓨터프로그래밍실습Ⅰ(PBL)<small>I718</small></td></tr>
-<tr><th>4</th><td class="red">확률통계(Flip)<small>N204</small></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-</table>
-</div>
+  <!-- 푸터: 모든 쪽 공통 -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="https://www.smu.ac.kr/" target="_blank" rel="noopener">상명대학교</a></li>
+        <li><a href="http://admission.smu.ac.kr/" target="_blank" rel="noopener">입학안내</a></li>
+        <li><a href="https://portal.smu.ac.kr/exsignon/sso/sso_index.jsp" target="_blank" rel="noopener">샘물포털</a></li>
+        <li><a href="http://libnt.smuc.ac.kr/" target="_blank" rel="noopener">학술정보관</a></li>
+        <li><a href="http://peerorum.smu.ac.kr/ko/" target="_blank" rel="noopener">피어오름</a></li>
+      </ul>
+      <ul class="footer-policy">
+        <li><a href="https://software.smu.ac.kr/board/policy/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/cctv.do" target="_blank" rel="noopener">영상정보처리기기 운영관리방침</a></li>
+        <li><a href="https://software.smu.ac.kr/board/policy/email.do" target="_blank" rel="noopener">이메일주소무단수집거부</a></li>
+      </ul>
+      <address class="footer-address">
+        <p>홈페이지콘텐츠담당자 : 소프트웨어학과 TEL: 041-550-5356 FAX: 041-550-5552</p>
+        <p>(우 31066) 충남 천안시 동남구 상명대길 31 상명대학교 공과대학교학팀 (한누리관 309호)</p>
+      </address>
+      <p class="footer-copyright">COPYRIGHT BY SANGMYUNG UNIVERSITY. ALL RIGHTS RESERVED.</p>
+      <p class="footer-copy">웹프로그래밍 기말 프로젝트 · 학과 홈페이지(software.smu.ac.kr)의 글 내용을 다시 정리해 만든 학생 작품입니다.</p>
+    </div>
+  </footer>
 
-<div id="schedule-second" class="schedule-panel">
-<h3>1-2학기</h3>
-<table class="schedule-table">
-<thead><tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr></thead>
-<tbody>
-<tr><th>9</th><td></td><td class="yellow">유비쿼터스<br>컴퓨팅과미래사회<small>I310</small></td><td></td><td class="green">컴퓨터프로그래밍Ⅱ(PBL)<small>I718</small></td><td></td></tr>
-<tr><th>10</th><td class="red">사고와표현<small>I305</small></td><td class="yellow">유비쿼터스<br>컴퓨팅과미래사회<small>I310</small></td><td></td><td class="green">컴퓨터프로그래밍Ⅱ(PBL)<small>I718</small></td><td></td></tr>
-<tr><th>11</th><td class="red">사고와표현<small>I305</small></td><td class="yellow">유비쿼터스<br>컴퓨팅과미래사회<small>I310</small></td><td></td><td class="green">컴퓨터프로그래밍Ⅱ(PBL)<small>I718</small></td><td></td></tr>
-<tr><th>12</th><td class="red">사고와표현<small>I305</small></td><td></td><td></td><td class="blue">기초수학<small>I208</small></td><td></td></tr>
-<tr><th>1</th><td></td><td class="lime">이산수학<small>I110</small></td><td></td><td class="blue">기초수학<small>I208</small></td><td class="purple">컴퓨터프로그래밍실습Ⅱ(PBL)<small>I718</small></td></tr>
-<tr><th>2</th><td></td><td class="lime">이산수학<small>I110</small></td><td></td><td class="blue">기초수학<small>I208</small></td><td class="purple">컴퓨터프로그래밍실습Ⅱ(PBL)<small>I718</small></td></tr>
-<tr><th>3</th><td></td><td class="lime">이산수학<small>I110</small></td><td></td><td class="orange">웹프로그래밍 및<br>AI에이전트 활용<small>I109</small></td><td class="purple">컴퓨터프로그래밍실습Ⅱ(PBL)<small>I718</small></td></tr>
-<tr><th>4</th><td></td><td></td><td></td><td class="orange">웹프로그래밍 및<br>AI에이전트 활용<small>I109</small></td><td></td></tr>
-<tr><th>5</th><td></td><td></td><td></td><td class="orange">웹프로그래밍 및<br>AI에이전트 활용<small>I109</small></td><td></td></tr>
-</tbody>
-</table>
-</div>
-</section>
+  <a class="top-button" href="#top" id="top-button">
+    <span aria-hidden="true">↑</span>
+    <span class="top-text">TOP</span>
+  </a>
 
-<section id="weekly-practice">
-<h2>웹프로그래밍 주차별 링크</h2>
-<ol class="week-list">
-<li><span>1주차 (자료 없음)</span></li><li><a href="week/DOC01.html">2주차</a></li><li><span>3주차 (자료없음)</span></li>
-<li><a href="week/DOC02.html">4주차</a></li><li><a href="week/DOC04.html">5주차</a></li><li><a href="week/DOC04.html">6주차</a></li>
-<li><a href="week/DOC05.html">7주차</a></li><li><span>8주차 (예정)</span></li><li><span>9주차 (예정)</span></li>
-<li><span>10주차 (예정)</span></li><li><span>11주차 (예정)</span></li><li><span>12주차 (예정)</span></li>
-<li><span>13주차 (예정)</span></li><li><span>14주차 (예정)</span></li><li><span>15주차 (예정)</span></li>
-</ol>
-</section>
-</main>
-
-<footer><div class="container">최종 수정일: 2026-12-03</div></footer>
-<script src="script.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
